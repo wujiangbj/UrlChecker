@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller output
+dist/
+build/
+*.spec
+
+# User configuration (contains email passwords)
+url_checker_config.json
+
+# Preview files
+icon_preview.png
+
+# IDE
+.vscode/
+.idea/
